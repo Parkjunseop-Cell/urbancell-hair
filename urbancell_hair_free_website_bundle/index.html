@@ -21,6 +21,92 @@ footer{padding:38px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 @media(max-width:760px){.wrap{width:min(100% - 36px,1160px)}nav{height:66px}.navlinks{gap:12px;font-size:9px}.hero{min-height:680px;padding-bottom:70px}.intro-grid,.location-grid{grid-template-columns:1fr;gap:25px}.services{grid-template-columns:1fr 1fr}.service{min-height:185px}.service h3{margin-top:40px}.gallery{grid-template-columns:1fr 1fr}.photo,.photo:nth-child(n){min-height:230px}.section-head{display:block}.section-head .bodycopy{margin-top:20px}section{padding:78px 0}footer{flex-direction:column}}
 @media(max-width:420px){.navlinks a:nth-child(2){display:none}.services{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr}}
 </style>
+  
+<title>SEO 메타 정보와 HairSalon JSON-LD</title>
+<!-- SEO 기본 정보 -->
+<title>신당역 미용실 URBANCELL HAIR | 탈색·염색·히피펌</title>
+<meta name="description" content="서울 신당역 인근 URBANCELL HAIR. 탈색, 디자인 염색, 히피펌, 디자인펌, 붙임머리 전문 헤어살롱. 서울 중구 퇴계로 425-1, 2층.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://parkjunseop-cell.github.io/urbancell-hair/">
+
+<!-- SNS 공유 정보 -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="URBANCELL HAIR | 신당역 헤어살롱">
+<meta property="og:description" content="탈색, 디자인 염색, 히피펌, 디자인펌, 붙임머리. 나만의 분위기를 완성하는 URBANCELL HAIR.">
+<meta property="og:url" content="https://parkjunseop-cell.github.io/urbancell-hair/">
+<meta property="og:locale" content="ko_KR">
+
+<!-- HairSalon 구조화 데이터 -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "@id": "https://parkjunseop-cell.github.io/urbancell-hair/#salon",
+  "name": "URBANCELL HAIR",
+  "alternateName": "어반셀헤어",
+  "url": "https://parkjunseop-cell.github.io/urbancell-hair/",
+  "telephone": "+82-2-2233-0038",
+  "description": "서울 신당역 인근에 위치한 헤어살롱. 탈색, 디자인 염색, 히피펌, 디자인펌, 붙임머리 서비스를 제공합니다.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "퇴계로 425-1, 2층",
+    "addressLocality": "중구",
+    "addressRegion": "서울특별시",
+    "addressCountry": "KR"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 37.5658785,
+    "longitude": 127.0190263
+  },
+  "hasMap": "https://map.naver.com/p/entry/place/1049872324?lng=127.0190263&lat=37.5658785",
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "10:00",
+      "closes": "22:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Tuesday",
+        "Wednesday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+    }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "URBANCELL HAIR 헤어 서비스",
+    "itemListElement": [
+      {
+        "@type": "OfferCatalog",
+        "name": "탈색 및 디자인 염색"
+      },
+      {
+        "@type": "OfferCatalog",
+        "name": "히피펌 및 디자인펌"
+      },
+      {
+        "@type": "OfferCatalog",
+        "name": "붙임머리"
+      }
+    ]
+  },
+  "sameAs": [
+    "https://map.naver.com/p/entry/place/1049872324"
+  ]
+}
+</script>
+
 </head>
 <body>
 <header><nav class="wrap"><a class="logo" href="#">URBANCELL HAIR</a><div class="navlinks"><a href="#about">ABOUT</a><a href="#services">SERVICES</a><a href="#work">WORK</a><a href="#visit">VISIT</a></div></nav></header>
